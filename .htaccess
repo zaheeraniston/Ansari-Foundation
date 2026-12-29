@@ -1,0 +1,12 @@
+# Block direct access to config and database directories
+<FilesMatch "\.(sql|env|log|ini)$">
+    Require all denied
+</FilesMatch>
+
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^config/ - [F,L]
+    RewriteRule ^database/ - [F,L]
+</IfModule>
