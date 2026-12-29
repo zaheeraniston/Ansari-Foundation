@@ -9,6 +9,7 @@ $currentScript = basename((string)($_SERVER['PHP_SELF'] ?? 'index.php'));
 
 $navItems = [
     ['file' => 'index.php', 'label' => t('home')],
+    ['file' => 'markaz-academy.php', 'label' => 'Academy'],
     ['file' => 'about.php', 'label' => t('about')],
     ['file' => 'campaigns.php', 'label' => t('campaigns')],
     ['file' => 'events.php', 'label' => t('events')],

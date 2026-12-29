@@ -19,6 +19,7 @@
           <h4>Quick Links</h4>
           <ul>
             <li><a href="<?= e(url('index.php')) ?>">Home</a></li>
+            <li><a href="<?= e(url('markaz-academy.php')) ?>" style="color:var(--brass-light);font-weight:600;">Markaz Ideal Academy</a></li>
             <li><a href="<?= e(url('about.php')) ?>">About Us</a></li>
             <li><a href="<?= e(url('campaigns.php')) ?>">Campaigns &amp; Drives</a></li>
             <li><a href="<?= e(url('events.php')) ?>">Events</a></li>

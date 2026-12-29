@@ -90,6 +90,30 @@ require __DIR__ . '/includes/header.php';
   </div>
 </section>
 
+<!-- 2.2. FLAGSHIP SCHOOL HIGHLIGHT: MARKAZ IDEAL ACADEMY (ADMISSION OPEN 2027) -->
+<section class="mia-home-spotlight" id="markaz-academy" aria-label="Markaz Ideal Academy Admission Open 2027">
+  <div class="container">
+    <div class="mia-spotlight-card">
+      <a href="<?= e(url('uploads/school/markaz-ideal-academy.png')) ?>" data-lightbox="<?= e(url('uploads/school/markaz-ideal-academy.png')) ?>" data-caption="Markaz Ideal Academy — Admission Open for 2027" class="mia-spotlight-media" title="Tap to zoom banner">
+        <img src="<?= e(url('uploads/school/markaz-ideal-academy.png')) ?>" alt="Markaz Ideal Academy — Admission Open for 2027" loading="lazy">
+      </a>
+      <div class="mia-spotlight-body">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.5rem;margin-bottom:0.55rem;">
+          <span class="mia-admission-pill">Admission Open 2027</span>
+          <span class="badge badge-navy" style="background:rgba(255,255,255,0.12);color:#e4c57e;">ESTD. 2026</span>
+        </div>
+        <h2>Markaz Ideal Academy</h2>
+        <p class="mia-spotlight-sub">An English Medium Day Cum Residential Islamic Value Based School &mdash; Betbari Gaon, Barbala, Howly, Barpeta, Assam</p>
+        <p class="mia-spotlight-desc">&ldquo;Education for Every Child, Hope for Every Family.&rdquo; Preparing students in modern knowledge, science, technology, AI, robotics, innovation, and entrepreneurship.</p>
+        <div class="mia-spotlight-actions">
+          <a href="<?= e(url('markaz-academy.php')) ?>" class="btn btn-gold">Explore School Page &rarr;</a>
+          <a href="https://wa.me/919678565440?text=Assalamu%20Alaikum%2C%20I%20would%20like%20to%20inquire%20about%20Admission%202027%20at%20Markaz%20Ideal%20Academy." target="_blank" rel="noopener" class="btn btn-forest">WhatsApp: 9678565440</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- 2.5. LIVE OFFICIAL ANNOUNCEMENTS (ADMIN-CONTROLLABLE) -->
 <?php if (!empty($announcements)): ?>
 <section class="ann-section" id="announcements" aria-label="Official announcements">

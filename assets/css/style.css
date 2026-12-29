@@ -2042,6 +2042,104 @@ body.is-navigating main {
 }
 
 /* ============================================================================
+   MARKAZ IDEAL ACADEMY — FLAGSHIP SCHOOL HIGHLIGHT & DEDICATED PAGE
+   ============================================================================ */
+.mia-admission-pill {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  background: #b91c1c; color: #fff;
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em;
+  text-transform: uppercase; padding: 0.28rem 0.78rem;
+  border-radius: 99px; border: 1px solid rgba(255,255,255,0.28);
+}
+.mia-hero-cta { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: 1.25rem; }
+
+/* Homepage High-Visibility Spotlight Banner */
+.mia-home-spotlight {
+  padding: 2.25rem 0 0.75rem;
+  background: var(--ivory);
+}
+.mia-spotlight-card {
+  display: grid; grid-template-columns: 1.05fr 0.95fr;
+  background: linear-gradient(145deg, #0b203a 0%, #123158 100%);
+  border-radius: 14px; overflow: hidden;
+  border: 2px solid var(--brass);
+  box-shadow: var(--shadow-lg);
+}
+.mia-spotlight-media {
+  background: #07182f; display: flex; align-items: center; justify-content: center;
+  padding: 0.65rem; overflow: hidden; border-right: 1px solid rgba(228,197,126,0.28);
+}
+.mia-spotlight-media img {
+  width: 100%; height: auto; max-height: 310px; object-fit: contain; border-radius: 8px; display: block;
+}
+.mia-spotlight-body {
+  padding: 1.75rem 2rem; color: #fff;
+  display: flex; flex-direction: column; justify-content: center;
+}
+.mia-spotlight-body h2 {
+  color: #fff; font-size: clamp(1.45rem, 2.5vw, 2rem);
+  margin: 0 0 0.35rem; line-height: 1.2;
+}
+.mia-spotlight-sub {
+  font-size: 0.82rem; font-weight: 600; color: var(--brass-light);
+  margin: 0 0 0.65rem; line-height: 1.45;
+}
+.mia-spotlight-desc {
+  font-size: 0.88rem; color: rgba(255,255,255,0.84);
+  margin: 0 0 1.2rem; line-height: 1.62;
+}
+.mia-spotlight-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+
+/* Dedicated Page Official Banner Frame */
+.mia-banner-frame {
+  max-width: 980px; margin: 0 auto;
+  background: #fff; padding: 0.6rem; border-radius: 12px;
+  border: 1.5px solid var(--border-strong); box-shadow: var(--shadow-md);
+}
+.mia-banner-frame img { width: 100%; height: auto; display: block; border-radius: 8px; }
+
+.mia-info-list { display: flex; flex-direction: column; gap: 0.8rem; font-size: 0.86rem; }
+.mia-info-list > div { padding-bottom: 0.7rem; border-bottom: 1px solid rgba(255,255,255,0.12); }
+.mia-info-list > div:last-child { border-bottom: 0; padding-bottom: 0; }
+.mia-info-lbl {
+  display: block; font-size: 0.66rem; text-transform: uppercase;
+  letter-spacing: 0.1em; color: var(--brass-light); font-weight: 700; margin-bottom: 0.15rem;
+}
+
+.mia-pillars-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.15rem; }
+.mia-pillar {
+  background: var(--white); border: 1px solid var(--border);
+  border-top: 3px solid var(--navy); border-radius: 10px;
+  padding: 1.3rem 1.25rem; box-shadow: var(--shadow-sm);
+}
+.mia-pillar.gold { border-top-color: var(--brass); }
+.mia-pillar.green { border-top-color: var(--forest); }
+.mia-pillar-ico {
+  width: 40px; height: 40px; border-radius: 9px;
+  background: var(--navy-soft); color: var(--navy);
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 0.8rem;
+}
+.mia-pillar.gold .mia-pillar-ico { background: var(--brass-soft); color: var(--brass-dark); }
+.mia-pillar.green .mia-pillar-ico { background: var(--forest-soft); color: var(--forest); }
+.mia-pillar h3 { font-size: 1.02rem; margin: 0 0 0.35rem; color: var(--navy); }
+.mia-pillar p { font-size: 0.85rem; color: var(--muted); margin: 0; line-height: 1.58; }
+
+@media (max-width: 900px) {
+  .mia-spotlight-card { grid-template-columns: 1fr; }
+  .mia-spotlight-media { border-right: 0; border-bottom: 1px solid rgba(228,197,126,0.28); }
+  .mia-pillars-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .mia-spotlight-body { padding: 1.2rem; }
+  .mia-spotlight-actions { flex-direction: column; }
+  .mia-spotlight-actions .btn { width: 100%; }
+  .mia-hero-cta { flex-direction: column; }
+  .mia-hero-cta .btn { width: 100%; }
+  .mia-pillars-grid { grid-template-columns: 1fr; gap: 0.8rem; }
+}
+
+/* ============================================================================
    MOBILE PERFECTION (<= 640px)
    ============================================================================ */
 @media (max-width: 640px) {
